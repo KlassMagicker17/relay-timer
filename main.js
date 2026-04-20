@@ -55,6 +55,22 @@ window.onload = () => {
     setTimer();
   };
 
+  document.getElementById("timer").onmousedown = (e) => {
+    e.preventDefault();
+
+    if (timer == null) {
+      timer = setInterval(timerFn, 1000);
+    } else {
+      clearInterval(timer);
+      timer = null;
+    }
+  };
+
+  document.getElementById("timer").ondblclick = (e) => {
+    e.preventDefault();
+    clearInterval(timer);
+  };
+
   document.getElementById("timer").onclick = (e) => {
     setTimer();
 
