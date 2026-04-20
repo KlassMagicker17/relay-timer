@@ -12,7 +12,7 @@ window.onload = () => {
   seconddisplay = document.getElementById("seconddisplay");
 
   const timerFn = () => {
-    console.log("bro workk");
+    // console.log("bro workk");
     if (currseconds == 0 && currminutes == 0) {
       clearInterval(timer);
       return;
@@ -26,18 +26,18 @@ window.onload = () => {
     }
 
     minutedisplay.innerText = currminutes;
-    seconddisplay.innerText = currseconds;
+    seconddisplay.innerText = String(currseconds).padStart(2, 0);
     currminutes;
   };
 
   let timer = setInterval(() => {
-    console.log("hi");
+    // console.log("hi");
   }, 1);
 
   function setTimer() {
-    console.log("hi");
+    // console.log("hi");
     minutedisplay.innerText = minutes;
-    seconddisplay.innerText = seconds;
+    seconddisplay.innerText = String(seconds).padStart(2, 0);
     currminutes = minutes;
     currseconds = seconds;
     clearInterval(timer);
@@ -53,5 +53,11 @@ window.onload = () => {
   document.getElementById("seconds").onchange = (e) => {
     seconds = Number(e.target.value);
     setTimer();
+  };
+
+  document.getElementById("timer").onclick = (e) => {
+    setTimer();
+
+    // e.target.style.border = "solid 10px red";
   };
 };

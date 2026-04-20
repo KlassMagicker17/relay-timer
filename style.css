@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    height: 100vh;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#timer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    padding: 3em;
+    font-size: 32px;
+    width: 7em;
+    border-radius: 50%;
+    border: solid 10px gray;
+
+    aspect-ratio: 1;
+}
