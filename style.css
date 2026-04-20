@@ -16,8 +16,7 @@ body {
     padding: 3em;
     font-size: 32px;
     width: 7em;
+    height: 7em;
     border-radius: 50%;
     border: solid 10px gray;
-
-    aspect-ratio: 1;
 }
