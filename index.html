@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relay Timer</title>
+    <script src="main.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <input type="number" name="minutes" id="minutes" min="0" />
+    <input type="number" name="seconds" id="seconds" min="0" max="59" />
+
+    <button id="timer" onclick="setTimer">
+      <p id="minutedisplay"></p>
+      :
+      <p id="seconddisplay"></p>
+    </button>
+  </body>
+</html>
