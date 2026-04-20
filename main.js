@@ -85,6 +85,7 @@ window.onload = () => {
   document.getElementById("timer").ondblclick = (e) => {
     e.preventDefault();
     clearInterval(timer);
+    timer = null;
   };
 
   document.getElementById("timer").onclick = (e) => {
