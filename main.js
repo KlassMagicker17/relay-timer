@@ -55,6 +55,22 @@ window.onload = () => {
     setTimer();
   };
 
+  document.getElementById("timer").ontouchstart = (e) => {
+    console.log("beep");
+    const touchTimer = setTimeout(() => {
+      if (timer == null) {
+        timer = setInterval(timerFn, 1000);
+      } else {
+        clearInterval(timer);
+        timer = null;
+      }
+    }, 500);
+
+    e.target.ontouchend = () => {
+      if (touchTimer) clearTimeout(touchTimer);
+    };
+  };
+
   document.getElementById("timer").onmousedown = (e) => {
     e.preventDefault();
 
